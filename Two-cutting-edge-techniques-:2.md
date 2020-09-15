@@ -1,0 +1,4 @@
+2. Feature Importance with the lime package: 
+
+The problem with advanced machine learning algorithms such as deep learning is that it’s near impossible to understand the algorithm because of its complexity.
+This has all changed with the lime package. The major advancement with lime is that, by recursively analyzing the models locally, it can extract feature importance that repeats globally. What this means to us is that lime has opened the door to understanding the ML models regardless of complexity. Now the best (and typically very complex) models can also be investigated and potentially understood as to what variables or features make the model tick.
